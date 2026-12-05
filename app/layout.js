@@ -18,6 +18,7 @@ const digits = localFont({
 
 export const metadata = {
   title: "Treasure Hours & Out of Time · Unofficial Fortnite Countdown",
+  icons: { icon: "data:," },
   description: "Count down to the final 10× Treasure Hours, doors opening, and Fortnite’s Out of Time Chapter 7 finale on December 5, 2026.",
 };
 

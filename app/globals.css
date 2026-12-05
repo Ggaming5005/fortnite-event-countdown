@@ -61,15 +61,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
   user-select: none;
 }
 .tokens .hero-art {
-  width: 49%; right: 1%;
-  object-fit: cover;
-  object-position: 50% 48%;
-  /* Keep the coin's circular silhouette and feather the surrounding cartography. */
-  object-fit: contain;
-  mask-image: linear-gradient(to right, transparent, black 22%, black 79%, transparent);
+  width: auto; height: 145%; right: 10%; top: -22.5%;
+  mask-image: linear-gradient(to right, transparent, black 21%, black 78%, transparent);
 }
 .live .hero-art {
-  right: 0; width: 64%; object-fit: cover; object-position: 50% 30%;
+  right: 0; width: 64%; object-fit: cover; object-position: 50% 8%;
   mask-image: linear-gradient(to right, transparent, black 25%, black);
 }
 .tokens .reading-shade { background: linear-gradient(92deg, #100b08d9, #23120994 34%, transparent 68%); }
@@ -122,7 +118,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 .status-row {
   gap: .65em; color: var(--accent);
-  font: 700 clamp(9px, calc(.96 * var(--u)), 16px)/1.25 Arial, sans-serif;
+  font: 700 clamp(9px, calc(1.03 * var(--u)), 16px)/1.25 Arial, sans-serif;
   letter-spacing: .12em;
 }
 .signal { width: .5em; height: .5em; border-radius: 50%; background: currentColor; box-shadow: 0 0 .65em currentColor; }
@@ -149,7 +145,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .schedule {
   gap: .64em; color: var(--light);
   margin-top: calc(1.5 * var(--u));
-  font: 600 clamp(9px, calc(.91 * var(--u)), 15px)/1.2 Arial, sans-serif;
+  font: 600 clamp(9px, calc(.97 * var(--u)), 15px)/1.2 Arial, sans-serif;
   text-transform: uppercase; letter-spacing: .065em;
 }
 .schedule svg { width: 1.22em; height: 1.22em; color: var(--accent); }
@@ -188,13 +184,13 @@ button:focus-visible, a:focus-visible { outline: 2px solid #c7ebff; outline-offs
 
 @container (max-width: 760px) {
   .banner-content { --u: min(1.43cqw, 3.7cqh); left: 4cqw; }
-  .tokens .hero-art { width: 54%; right: -2%; }
+  .tokens .hero-art { right: 1%; }
   .live .hero-art { width: 62%; object-position: 56% 40%; }
 }
 @container (max-width: 510px) {
   .banner-content { --u: min(2cqw, 3.63cqh); left: 5.5cqw; }
   .event-title { font-size: calc(5.4 * var(--u)); }
-  .tokens .hero-art { width: 67%; height: 88%; right: -15%; top: 3%; }
+  .tokens .hero-art { height: 106%; right: -12%; top: -3%; }
   .live .hero-art { width: 72%; right: -6%; object-position: 51% 40%; }
   .tokens .reading-shade { background: linear-gradient(90deg, #100b08e6 4%, #1e130c77 52%, transparent 87%); }
   .live .reading-shade { background: linear-gradient(90deg, #100e1be6 4%, #140d2388 49%, transparent 85%); }

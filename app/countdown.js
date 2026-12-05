@@ -94,7 +94,7 @@ const Credits = memo(function Credits() {
         <div className="credits-body">
           <h2>Unofficial fan content</h2>
           <p>Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic.</p>
-          <p>Artwork and schedules from <a href="https://x.com/Fortnite/status/2127961681892708470">Fortnite’s Treasure Hours announcement</a> and the <a href="https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5">Out of Time event announcement</a>.</p>
+          <p>Event times from <a href="https://x.com/Fortnite/status/2127961681892708470">Fortnite’s Treasure Hours announcement</a> and the <a href="https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5">Out of Time event announcement</a>. <a href="https://github.com/Ggaming5005/fortnite-event-countdown#artwork-and-credits">Artwork sources and credits</a>.</p>
           <form method="dialog"><button>Close</button></form>
         </div>
       </dialog>
